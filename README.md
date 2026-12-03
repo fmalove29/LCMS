@@ -20,6 +20,14 @@ npm run preview
 
 The production build exports static routes into `apps/web/out`. The included preview server serves those routes on port 3000.
 
+### Deploy the web app to Vercel
+
+Import the GitHub repository with the **Next.js** framework preset and **Root Directory** set to `apps/web`. Enable **Include source files outside of the Root Directory in the Build Step** so the shared packages and design tokens are available. The checked-in `apps/web/vercel.json` runs `npm --prefix ../.. ci --include=dev` to install from the workspace root, including its build tooling. Use `npm run build` for the build command and leave the output directory at the Next.js default. Use Node.js 22.14 or newer.
+
+Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in the Vercel project before building, using the same public configuration described below. Keep secret and service-role keys out of Vercel's client environment. Supabase continues to host the backend.
+
+After changing dependency declarations or install settings, redeploy without the existing build cache to verify a fresh install.
+
 ## Run Flutter
 
 Verified SDK: Flutter 3.35.3 / Dart 3.9.2. Chrome is the simplest available target on this machine.
