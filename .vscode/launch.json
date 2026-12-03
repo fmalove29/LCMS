@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "LendFlow Flutter",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/apps/mobile",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define-from-file=supabase.local.json"
+      ]
+    },
+    {
+      "name": "LendFlow Flutter Web",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/apps/mobile",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "toolArgs": [
+        "--web-port",
+        "5173",
+        "--dart-define-from-file=supabase.local.json"
+      ]
+    }
+  ]
+}

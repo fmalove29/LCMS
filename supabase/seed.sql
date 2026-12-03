@@ -1,0 +1,2 @@
+-- Application metadata is inserted by the initial migration.
+-- No customer or financial seed data is installed in the hosted project.

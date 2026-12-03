@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": { "config": "", "css": "src/styles/globals.css", "baseColor": "slate", "cssVariables": true },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@lendflow/react-ui/components",
+    "utils": "@lendflow/react-ui/utils",
+    "ui": "@lendflow/react-ui/primitives",
+    "lib": "@lendflow/react-ui/lib",
+    "hooks": "@lendflow/react-ui/hooks"
+  }
+}

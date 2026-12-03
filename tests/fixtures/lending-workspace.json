@@ -1,0 +1,384 @@
+{
+  "orders": [],
+  "asOf": "2026-11-24",
+  "isStaff": true,
+  "isOwner": true,
+  "currentCustomerId": "CUS-test",
+  "customers": [
+    {
+      "id": "CUS-test",
+      "authUserId": "00000000-0000-4000-8000-000000000002",
+      "firstName": "Integration",
+      "lastName": "Customer",
+      "name": "Integration Customer",
+      "mobile": "09000000000",
+      "email": "customer@integration.invalid",
+      "address": "Synthetic test address",
+      "creditLimit": 10000000,
+      "accountStatus": "Active",
+      "version": 1,
+      "enrollmentDate": "2026-11-24",
+      "barangay": "",
+      "municipality": "",
+      "province": "",
+      "birthDate": "",
+      "civilStatus": "",
+      "employment": "",
+      "employer": "",
+      "occupation": "",
+      "monthlyIncome": 0,
+      "creditStatus": "",
+      "username": ""
+    }
+  ],
+  "plans": [
+    {
+      "id": "PLAN-test",
+      "name": "45 day plan",
+      "interestKind": "flat_percent",
+      "interestValue": 10,
+      "termDays": 45,
+      "installments": 45,
+      "active": true,
+      "version": 1
+    }
+  ],
+  "loans": [
+    {
+      "id": "LN-test",
+      "customerId": "CUS-test",
+      "planId": "PLAN-test",
+      "planName": "45 day plan",
+      "termDays": 45,
+      "installments": 45,
+      "version": 4,
+      "type": "Cash",
+      "principal": 2000000,
+      "interest": 200000,
+      "interestKind": "flat_percent",
+      "interestValue": 10,
+      "fees": 0,
+      "discount": 0,
+      "downPayment": 0,
+      "rateBasisPoints": 1000,
+      "ratePeriod": "per whole loan term",
+      "frequency": "Daily",
+      "createdAt": "2026-11-24",
+      "approvalStatus": "Approved",
+      "loanStatus": "Active",
+      "releaseDate": "2026-11-24",
+      "releaseMethod": "Cash",
+      "remarks": "Synthetic integration fixture",
+      "items": [],
+      "history": [
+        {
+          "action": "Loan released",
+          "actor": "Staff",
+          "date": "2026-11-24T01:00:00Z",
+          "remarks": "Synthetic integration fixture"
+        }
+      ],
+      "schedule": [
+        {
+          "id": "INS-test-1",
+          "number": 1,
+          "dueDate": "2026-11-25",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-2",
+          "number": 2,
+          "dueDate": "2026-11-26",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-3",
+          "number": 3,
+          "dueDate": "2026-11-27",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-4",
+          "number": 4,
+          "dueDate": "2026-11-28",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-5",
+          "number": 5,
+          "dueDate": "2026-11-29",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-6",
+          "number": 6,
+          "dueDate": "2026-11-30",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-7",
+          "number": 7,
+          "dueDate": "2026-12-01",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-8",
+          "number": 8,
+          "dueDate": "2026-12-02",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-9",
+          "number": 9,
+          "dueDate": "2026-12-03",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-10",
+          "number": 10,
+          "dueDate": "2026-12-04",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-11",
+          "number": 11,
+          "dueDate": "2026-12-05",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-12",
+          "number": 12,
+          "dueDate": "2026-12-06",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-13",
+          "number": 13,
+          "dueDate": "2026-12-07",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-14",
+          "number": 14,
+          "dueDate": "2026-12-08",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-15",
+          "number": 15,
+          "dueDate": "2026-12-09",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-16",
+          "number": 16,
+          "dueDate": "2026-12-10",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-17",
+          "number": 17,
+          "dueDate": "2026-12-11",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-18",
+          "number": 18,
+          "dueDate": "2026-12-12",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-19",
+          "number": 19,
+          "dueDate": "2026-12-13",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-20",
+          "number": 20,
+          "dueDate": "2026-12-14",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-21",
+          "number": 21,
+          "dueDate": "2026-12-15",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-22",
+          "number": 22,
+          "dueDate": "2026-12-16",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-23",
+          "number": 23,
+          "dueDate": "2026-12-17",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-24",
+          "number": 24,
+          "dueDate": "2026-12-18",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-25",
+          "number": 25,
+          "dueDate": "2026-12-19",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-26",
+          "number": 26,
+          "dueDate": "2026-12-20",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-27",
+          "number": 27,
+          "dueDate": "2026-12-21",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-28",
+          "number": 28,
+          "dueDate": "2026-12-22",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-29",
+          "number": 29,
+          "dueDate": "2026-12-23",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-30",
+          "number": 30,
+          "dueDate": "2026-12-24",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-31",
+          "number": 31,
+          "dueDate": "2026-12-25",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-32",
+          "number": 32,
+          "dueDate": "2026-12-26",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-33",
+          "number": 33,
+          "dueDate": "2026-12-27",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-34",
+          "number": 34,
+          "dueDate": "2026-12-28",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-35",
+          "number": 35,
+          "dueDate": "2026-12-29",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-36",
+          "number": 36,
+          "dueDate": "2026-12-30",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-37",
+          "number": 37,
+          "dueDate": "2026-12-31",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-38",
+          "number": 38,
+          "dueDate": "2027-01-01",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-39",
+          "number": 39,
+          "dueDate": "2027-01-02",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-40",
+          "number": 40,
+          "dueDate": "2027-01-03",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-41",
+          "number": 41,
+          "dueDate": "2027-01-04",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-42",
+          "number": 42,
+          "dueDate": "2027-01-05",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-43",
+          "number": 43,
+          "dueDate": "2027-01-06",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-44",
+          "number": 44,
+          "dueDate": "2027-01-07",
+          "amount": 48888
+        },
+        {
+          "id": "INS-test-45",
+          "number": 45,
+          "dueDate": "2027-01-08",
+          "amount": 48928
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-test",
+      "customerId": "CUS-test",
+      "date": "2026-11-24",
+      "amount": 48888,
+      "method": "Cash",
+      "reference": "TEST-RECEIPT",
+      "receivedBy": "Staff",
+      "remarks": "Synthetic fixture",
+      "status": "Posted",
+      "reversalReason": null,
+      "version": 2,
+      "allocations": [
+        {
+          "loanId": "LN-test",
+          "installmentId": "INS-test-1",
+          "amount": 48888
+        }
+      ]
+    }
+  ],
+  "products": [],
+  "users": [],
+  "roles": [],
+  "notifications": [],
+  "followUps": [],
+  "brands": [],
+  "categories": []
+}

@@ -1,0 +1,20 @@
+{
+  "folders": [
+    {
+      "name": "LendFlow",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "dart.lineLength": 100,
+    "files.exclude": {
+      "**/.dart_tool": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "Dart-Code.flutter",
+      "dbaeumer.vscode-eslint"
+    ]
+  }
+}

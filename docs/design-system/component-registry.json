@@ -1,0 +1,1395 @@
+{
+  "version": "0.2.0",
+  "status": "interactive prototype",
+  "components": [
+    {
+      "name": "AppApprovalTimeline",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppApprovalTimeline provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/composites/app_financial_widgets.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=approval-timeline",
+      "example": {
+        "react": "<AppApprovalTimeline events={history} />",
+        "flutter": "AppApprovalTimeline(events: history)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppBalanceCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppBalanceCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": "packages/flutter-ui/lib/src/composites/app_financial_widgets.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppButton",
+      "version": "0.2.0",
+      "category": "Actions",
+      "description": "AppButton provides reusable action presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "primary",
+        "secondary",
+        "outline",
+        "ghost",
+        "destructive",
+        "link"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large",
+        "icon (React)"
+      ],
+      "states": [
+        "default",
+        "focus",
+        "disabled",
+        "loading"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible name, keyboard activation, disabled duplicate submission and focus visibility.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=buttons",
+      "example": {},
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppChart",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppChart provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/composites/chart.tsx",
+      "flutter": "packages/flutter-ui/lib/src/composites/app_chart.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=charts",
+      "example": {
+        "react": "<AppChart title=\"Collections vs expected\" data={series} kind=\"area\" />",
+        "flutter": "AppChart(title: 'Collections vs expected', data: series, kind: AppChartKind.area)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppChartDatum",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppChartDatum provides reusable display presentation. Features supply values and callbacks.",
+      "react": null,
+      "flutter": "packages/flutter-ui/lib/src/composites/app_chart.dart",
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppCodeExample",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppCodeExample provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/composites/selection.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppCombobox",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppCombobox provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/composites/selection.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_selection.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=customer-selector",
+      "example": {
+        "react": "<AppCombobox label=\"Customer\" options={customerOptions} value={customerId} onChange={setCustomerId} />",
+        "flutter": "AppCombobox(label: 'Customer', options: customerNames, value: selectedCustomer, onSelected: (value) => setState(() => selectedCustomer = value))"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppCurrencyInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppCurrencyInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/financial-inputs.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_currency_input.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=currency-input",
+      "example": {
+        "react": "<AppCurrencyInput label=\"Payment amount\" valueMinor={amount} onValueChange={setAmount} minMinor={1} />",
+        "flutter": "AppCurrencyInput(label: 'Payment amount', valueMinor: amount, minMinor: 1, onValueChanged: (value) => setState(() => amount = value))"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppCustomerCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppCustomerCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=customer-card",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppDataTable",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppDataTable provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/composites/data-table.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=data-tables",
+      "example": {
+        "react": "<AppDataTable data={rows} columns={columns} searchLabel=\"Search installments\" />",
+        "flutter": "AppPaymentSchedule(entries: entries, masked: privacyEnabled)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppDialog",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppDialog provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=dialogs",
+      "example": {
+        "react": "<AppDialog open={open} onOpenChange={setOpen} title=\"Submit demo application?\">{confirmation}</AppDialog>",
+        "flutter": "showAppConfirmation(context, title: 'Submit demo application?', description: 'This changes demonstration state only.', confirmLabel: 'Submit demo')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppEmailInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppEmailInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/financial-inputs.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppFileUpload",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppFileUpload provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/composites/selection.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_selection.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppFinancialAmount",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppFinancialAmount provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=data-display",
+      "example": {
+        "react": "<AppFinancialAmount value={1287500} large masked={privacyEnabled} />",
+        "flutter": "AppFinancialAmount(value: 1287500, large: true, masked: privacyEnabled)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppFinancialSummary",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppFinancialSummary provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=financial-summary",
+      "example": {
+        "react": "<AppFinancialSummary rows={[{label: \"Principal\", value: 1250000}, {label: \"Total payable\", value: 1287500, emphasis: true}]} />",
+        "flutter": "AppFinancialSummary(rows: [(label: 'Principal', value: 1250000), (label: 'Total payable', value: 1287500)])"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppIconButton",
+      "version": "0.2.0",
+      "category": "Actions",
+      "description": "AppIconButton provides reusable action presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "default",
+        "focus",
+        "disabled",
+        "loading"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible name, keyboard activation, disabled duplicate submission and focus visibility.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=buttons",
+      "example": {},
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppKpiCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppKpiCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=kpi-card",
+      "example": {
+        "react": "<AppFinancialAmount value={1287500} large masked={privacyEnabled} />",
+        "flutter": "AppFinancialAmount(value: 1287500, large: true, masked: privacyEnabled)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppLoanCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppLoanCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": "packages/flutter-ui/lib/src/composites/app_financial_widgets.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=loan-card",
+      "example": {
+        "react": "<AppLoanCard reference=\"LA-2026-000001\" title=\"Cash loan\" totalPayable={1287500} remaining={1030000} status={<AppStatusBadge namespace=\"loan\" code=\"Active\" />} />",
+        "flutter": "AppLoanCard(reference: 'LA-2026-000001', title: 'Cash loan', totalPayable: 1287500, remaining: 1030000, status: appStatus('loan', 'Active'), onTap: openLoan)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppMultiSelect",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppMultiSelect provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": null,
+      "flutter": "packages/flutter-ui/lib/src/components/app_selection.dart",
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppNotificationCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppNotificationCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppNumberInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppNumberInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/financial-inputs.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppPageHeader",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppPageHeader provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=transaction-header",
+      "example": {
+        "react": "<AppPageHeader title=\"Loan application\" description=\"Demonstration data\" actions={actions} />",
+        "flutter": "AppBar(title: const Text('Loan application'), actions: actions)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "version": "0.2.0",
+      "category": "Feedback",
+      "react": "packages/react-ui/src/components/page-skeleton.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_skeleton.dart",
+      "platformDifference": "React uses CSS placeholders; Flutter uses native themed blocks. Both pulse only when reduced motion is disabled.",
+      "variants": [
+        "account",
+        "form",
+        "workspace"
+      ],
+      "sizes": [
+        "responsive full container width"
+      ],
+      "states": [
+        "loading",
+        "removed on completion or error",
+        "static with reduced motion"
+      ],
+      "usage": "Mount while a page or initial data is pending. Features retain loading state; skeletons contain no data or actions.",
+      "accessibility": "One labeled loading status per page; individual blocks are decorative and hidden from assistive technology.",
+      "tokens": [
+        "muted/surface container",
+        "spacing",
+        "radius",
+        "motion"
+      ],
+      "preview": "/design-system?section=skeleton",
+      "example": {
+        "react": "<AppPageSkeleton variant=\"workspace\" label=\"Loading page\" />",
+        "flutter": "const AppPageSkeleton(variant: AppPageSkeletonVariant.workspace, label: 'Loading page')"
+      },
+      "do": "Choose a layout matching the arriving content and remove it when loading settles.",
+      "dont": "Do not add artificial delays, show fabricated customer values or place data fetching in the shared UI.",
+      "name": "AppPageSkeleton",
+      "description": "Accessible account, form and workspace loading layouts composed from AppSkeleton."
+    },
+    {
+      "name": "AppPasswordInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppPasswordInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppPaymentCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppPaymentCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": "packages/flutter-ui/lib/src/composites/app_financial_widgets.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppPaymentSchedule",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppPaymentSchedule provides reusable display presentation. Features supply values and callbacks.",
+      "react": null,
+      "flutter": "packages/flutter-ui/lib/src/composites/app_financial_widgets.dart",
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=payment-schedule",
+      "example": {
+        "react": "<AppDataTable data={rows} columns={columns} searchLabel=\"Search installments\" />",
+        "flutter": "AppPaymentSchedule(entries: entries, masked: privacyEnabled)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppPercentageInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppPercentageInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/financial-inputs.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppPhoneInput",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppPhoneInput provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/financial-inputs.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppProductCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppProductCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppProgressCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppProgressCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppRecordCard",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppRecordCard provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/business/record-cards.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=cards",
+      "example": {
+        "react": "<AppCard title=\"Customer information\" description=\"Demonstration account\">{content}</AppCard>",
+        "flutter": "AppCard(title: 'Customer information', description: 'Demonstration account', child: content)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppSelect",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "A labeled single-choice field built from the shadcn/Radix Select on React and a native Material dropdown on Flutter.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "React uses a portaled shadcn/Radix listbox with keyboard navigation and typeahead; Flutter uses DropdownButtonFormField.",
+      "variants": [
+        "single selection"
+      ],
+      "sizes": [
+        "full container width; token-based control height"
+      ],
+      "states": [
+        "placeholder",
+        "selected",
+        "open",
+        "disabled",
+        "disabled option (React)",
+        "error",
+        "loading (host disables the control)"
+      ],
+      "usage": "Pass string value and onValueChange on React; use Controller for React Hook Form. Use placeholder for an empty selection and non-empty option values. Mount loading state in the host.",
+      "accessibility": "Visible label, linked helper/error text, keyboard and typeahead selection, disabled options, and focus restoration on Escape.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=select",
+      "example": {
+        "react": "<AppSelect label=\"Payment method\" placeholder=\"Choose a payment method\" value={method} onValueChange={setMethod} options={[{ value: \"cash\", label: \"Cash\" }, { value: \"bank\", label: \"Bank Transfer\" }]} />",
+        "flutter": "AppSelect(label: 'Payment method', value: method, options: const ['Cash', 'Bank Transfer'], onChanged: (value) => setState(() => method = value))"
+      },
+      "do": "Use a placeholder for an empty value and pass feature-owned options and callbacks.",
+      "dont": "Do not use empty option values or native onChange/register props on React. Use Controller for form fields."
+    },
+    {
+      "version": "0.2.0",
+      "category": "Feedback",
+      "react": "packages/react-ui/src/primitives/skeleton.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_skeleton.dart",
+      "platformDifference": "React uses CSS placeholders; Flutter uses native themed blocks. Both pulse only when reduced motion is disabled.",
+      "variants": [
+        "placeholder block"
+      ],
+      "sizes": [
+        "responsive full container width"
+      ],
+      "states": [
+        "loading",
+        "removed on completion or error",
+        "static with reduced motion"
+      ],
+      "usage": "Mount while a page or initial data is pending. Features retain loading state; skeletons contain no data or actions.",
+      "accessibility": "One labeled loading status per page; individual blocks are decorative and hidden from assistive technology.",
+      "tokens": [
+        "muted/surface container",
+        "spacing",
+        "radius",
+        "motion"
+      ],
+      "preview": "/design-system?section=skeleton",
+      "example": {
+        "react": "<AppSkeleton className=\"h-4 w-48\" />",
+        "flutter": "const AppSkeleton(width: 192, height: 16)"
+      },
+      "do": "Choose a layout matching the arriving content and remove it when loading settles.",
+      "dont": "Do not add artificial delays, show fabricated customer values or place data fetching in the shared UI.",
+      "name": "AppSkeleton",
+      "description": "Decorative placeholder block."
+    },
+    {
+      "name": "AppStatePanel",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppStatePanel provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_state_panel.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=feedback",
+      "example": {
+        "react": "<AppStatePanel kind=\"error\" title=\"Unable to load records\" description=\"Try loading the demonstration again.\" onRetry={retry} />",
+        "flutter": "AppStatePanel(title: 'Unable to load records', description: 'Try loading the demonstration again.', action: AppButton(label: 'Retry', onPressed: retry))"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppStatusBadge",
+      "version": "0.2.0",
+      "category": "Presentation",
+      "description": "AppStatusBadge provides reusable display presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_components.dart",
+      "platformDifference": "Owned implementations on both platforms; native layout and interaction conventions apply.",
+      "variants": [
+        "soft",
+        "outline",
+        "solid"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "data-driven; host composes loading/empty/error where needed"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Text labels accompany color; amounts remain readable and layouts adapt to available width.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=badges",
+      "example": {
+        "react": "<AppStatusBadge namespace=\"approval\" code=\"ForReview\" variant=\"soft\" />",
+        "flutter": "AppStatusBadge(status: appStatus('approval', 'ForReview'), variant: AppBadgeVariant.soft)"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppTextArea",
+      "version": "0.2.0",
+      "category": "Forms",
+      "description": "AppTextArea provides reusable labeled input presentation. Features supply values and callbacks.",
+      "react": "packages/react-ui/src/components/base.tsx",
+      "flutter": null,
+      "platformDifference": "Platform-specific component; use the documented native composition rather than assuming an identical wrapper API.",
+      "variants": [
+        "See typed source contract"
+      ],
+      "sizes": [
+        "Content-responsive"
+      ],
+      "states": [
+        "empty",
+        "populated",
+        "disabled",
+        "read-only",
+        "error"
+      ],
+      "usage": "Connect callbacks to feature state; use synthetic values in catalogs.",
+      "accessibility": "Visible label, associated helper/error and native keyboard input.",
+      "tokens": [
+        "semantic colors",
+        "typography",
+        "spacing",
+        "radius",
+        "component dimensions"
+      ],
+      "preview": "/design-system?section=inputs",
+      "example": {
+        "react": "<AppInput label=\"Customer name\" required description=\"Fictional details only.\" />",
+        "flutter": "AppInput(label: 'Customer name', required: true, helper: 'Fictional details only.')"
+      },
+      "do": "Pass typed values and meaningful accessible names. Keep domain decisions in the feature.",
+      "dont": "Do not fetch data, enforce permissions, or calculate production lending rules inside presentation."
+    },
+    {
+      "name": "AppTopLoader",
+      "version": "0.2.0",
+      "category": "Feedback",
+      "description": "Indeterminate page loading progress using shared brand colors and spacing.",
+      "react": "packages/react-ui/src/components/top-loader.tsx",
+      "flutter": "packages/flutter-ui/lib/src/components/app_top_loader.dart",
+      "platformDifference": "React anchors the bar inside a positioned page container; Flutter hosts place it at the top of the page body.",
+      "variants": [
+        "indeterminate"
+      ],
+      "sizes": [
+        "4px high; full width"
+      ],
+      "states": [
+        "loading",
+        "hidden when host finishes",
+        "static with reduced motion"
+      ],
+      "usage": "Mount inside a positioned page container while route or initial data is pending. Keep the sidebar and navigation outside the loading boundary.",
+      "accessibility": "A descriptive label, indeterminate progress semantics, no pointer interception and reduced-motion support.",
+      "tokens": [
+        "primary",
+        "spacing.s1"
+      ],
+      "preview": "/design-system?section=top-loader",
+      "example": {
+        "react": "{loading && <AppTopLoader label=\"Loading page\" />}",
+        "flutter": "if (loading) const AppTopLoader(label: 'Loading page')"
+      },
+      "do": "Tie visibility to actual pending work and remove it on success, failure or cancellation.",
+      "dont": "Do not show a guessed percentage or put navigation/data logic in the shared component."
+    }
+  ]
+}

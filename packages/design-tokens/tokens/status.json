@@ -1,0 +1,198 @@
+{
+  "approval": {
+    "Open": {
+      "label": "Open",
+      "tone": "neutral",
+      "icon": "File",
+      "accessibleLabel": "Approval status: Open"
+    },
+    "ForReview": {
+      "label": "For Review",
+      "tone": "warning",
+      "icon": "ClipboardCheck",
+      "accessibleLabel": "Approval status: For Review"
+    },
+    "Approved": {
+      "label": "Approved",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "accessibleLabel": "Approval status: Approved"
+    },
+    "Rejected": {
+      "label": "Rejected",
+      "tone": "danger",
+      "icon": "CircleX",
+      "accessibleLabel": "Approval status: Rejected"
+    },
+    "Cancelled": {
+      "label": "Cancelled",
+      "tone": "neutral",
+      "icon": "Ban",
+      "accessibleLabel": "Approval status: Cancelled"
+    }
+  },
+  "loan": {
+    "Active": {
+      "label": "Active",
+      "tone": "information",
+      "icon": "Activity",
+      "accessibleLabel": "Loan status: Active"
+    },
+    "Completed": {
+      "label": "Completed",
+      "tone": "success",
+      "icon": "CheckCheck",
+      "accessibleLabel": "Loan status: Completed"
+    },
+    "WrittenOff": {
+      "label": "Written Off",
+      "tone": "neutral",
+      "icon": "Archive",
+      "accessibleLabel": "Loan status: Written Off"
+    }
+  },
+  "payment": {
+    "Pending": {
+      "label": "Pending",
+      "tone": "neutral",
+      "icon": "Clock",
+      "accessibleLabel": "Payment status: Pending"
+    },
+    "PartiallyPaid": {
+      "label": "Partially Paid",
+      "tone": "warning",
+      "icon": "CircleDashed",
+      "accessibleLabel": "Payment status: Partially Paid"
+    },
+    "Paid": {
+      "label": "Paid",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "accessibleLabel": "Payment status: Paid"
+    },
+    "Posted": {
+      "label": "Posted",
+      "tone": "success",
+      "icon": "Check",
+      "accessibleLabel": "Payment status: Posted"
+    },
+    "Reversed": {
+      "label": "Reversed",
+      "tone": "danger",
+      "icon": "Undo2",
+      "accessibleLabel": "Payment status: Reversed"
+    }
+  },
+  "delinquency": {
+    "Current": {
+      "label": "Current",
+      "tone": "neutral",
+      "icon": "CircleCheck",
+      "accessibleLabel": "Delinquency status: Current"
+    },
+    "DueToday": {
+      "label": "Due Today",
+      "tone": "warning",
+      "icon": "CalendarDays",
+      "accessibleLabel": "Delinquency status: Due Today"
+    },
+    "Overdue": {
+      "label": "Overdue",
+      "tone": "danger",
+      "icon": "ClockAlert",
+      "accessibleLabel": "Delinquency status: Overdue"
+    }
+  },
+  "account": {
+    "Active": {
+      "label": "Active",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "accessibleLabel": "Account status: Active"
+    },
+    "Disabled": {
+      "label": "Disabled",
+      "tone": "neutral",
+      "icon": "Ban",
+      "accessibleLabel": "Account status: Disabled"
+    }
+  },
+  "catalog": {
+    "Active": {
+      "label": "Active",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "accessibleLabel": "Catalog status: Active"
+    },
+    "Inactive": {
+      "label": "Inactive",
+      "tone": "neutral",
+      "icon": "Ban",
+      "accessibleLabel": "Catalog status: Inactive"
+    }
+  },
+  "order": {
+    "Pending": {
+      "label": "Pending",
+      "tone": "warning",
+      "icon": "Clock",
+      "accessibleLabel": "Order fulfillment status: Pending"
+    },
+    "Confirmed": {
+      "label": "Confirmed",
+      "tone": "information",
+      "icon": "ClipboardCheck",
+      "accessibleLabel": "Order fulfillment status: Confirmed"
+    },
+    "Completed": {
+      "label": "Completed",
+      "tone": "success",
+      "icon": "CheckCheck",
+      "accessibleLabel": "Order fulfillment status: Completed"
+    },
+    "Cancelled": {
+      "label": "Cancelled",
+      "tone": "neutral",
+      "icon": "Ban",
+      "accessibleLabel": "Order fulfillment status: Cancelled"
+    },
+    "AwaitingStock": {
+      "label": "Awaiting stock",
+      "tone": "warning",
+      "icon": "Clock",
+      "accessibleLabel": "Order fulfillment status: Awaiting stock"
+    },
+    "PartiallyAllocated": {
+      "label": "Partially allocated",
+      "tone": "warning",
+      "icon": "Clock",
+      "accessibleLabel": "Order fulfillment status: Partially allocated"
+    }
+  },
+  "installment": {
+    "Unpaid": {
+      "label": "Unpaid",
+      "tone": "neutral",
+      "icon": "Clock",
+      "accessibleLabel": "Installment payment status: Unpaid"
+    },
+    "PartiallyPaid": {
+      "label": "Partially Paid",
+      "tone": "warning",
+      "icon": "CircleDashed",
+      "accessibleLabel": "Installment payment status: Partially Paid"
+    },
+    "Paid": {
+      "label": "Paid",
+      "tone": "success",
+      "icon": "CircleCheck",
+      "accessibleLabel": "Installment payment status: Paid"
+    },
+    "NotReleased": {
+      "label": "Not released",
+      "tone": "neutral",
+      "icon": "CalendarDays",
+      "accessibleLabel": "Installment payment status: Not released"
+    }
+  }
+}

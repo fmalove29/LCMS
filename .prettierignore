@@ -1,0 +1,11 @@
+node_modules/
+**/.next/
+**/out/
+**/storybook-static/
+**/build/
+**/bin/
+**/obj/
+packages/design-tokens/generated/
+**/*.g.dart
+**/*.lock.json
+package-lock.json

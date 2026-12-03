@@ -1,0 +1,978 @@
+{
+  "color": {
+    "teal700": {
+      "$type": "color",
+      "$value": "#0F766E"
+    },
+    "teal800": {
+      "$type": "color",
+      "$value": "#115E59"
+    },
+    "teal400": {
+      "$type": "color",
+      "$value": "#2DD4BF"
+    },
+    "teal950": {
+      "$type": "color",
+      "$value": "#042F2E"
+    },
+    "teal100": {
+      "$type": "color",
+      "$value": "#CCFBF1"
+    },
+    "slate50": {
+      "$type": "color",
+      "$value": "#F8FAFC"
+    },
+    "slate100": {
+      "$type": "color",
+      "$value": "#F1F5F9"
+    },
+    "slate200": {
+      "$type": "color",
+      "$value": "#E2E8F0"
+    },
+    "slate300": {
+      "$type": "color",
+      "$value": "#CBD5E1"
+    },
+    "slate400": {
+      "$type": "color",
+      "$value": "#94A3B8"
+    },
+    "slate500": {
+      "$type": "color",
+      "$value": "#64748B"
+    },
+    "slate600": {
+      "$type": "color",
+      "$value": "#475569"
+    },
+    "slate700": {
+      "$type": "color",
+      "$value": "#334155"
+    },
+    "slate800": {
+      "$type": "color",
+      "$value": "#1E293B"
+    },
+    "slate900": {
+      "$type": "color",
+      "$value": "#0F172A"
+    },
+    "canvasDark": {
+      "$type": "color",
+      "$value": "#0B1120"
+    },
+    "surfaceDark": {
+      "$type": "color",
+      "$value": "#111827"
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#FFFFFF"
+    },
+    "red700": {
+      "$type": "color",
+      "$value": "#B91C1C"
+    },
+    "red300": {
+      "$type": "color",
+      "$value": "#FCA5A5"
+    },
+    "red50": {
+      "$type": "color",
+      "$value": "#FEF2F2"
+    },
+    "red950": {
+      "$type": "color",
+      "$value": "#450A0A"
+    },
+    "green800": {
+      "$type": "color",
+      "$value": "#166534"
+    },
+    "green100": {
+      "$type": "color",
+      "$value": "#DCFCE7"
+    },
+    "green50": {
+      "$type": "color",
+      "$value": "#F0FDF4"
+    },
+    "green300": {
+      "$type": "color",
+      "$value": "#86EFAC"
+    },
+    "green950": {
+      "$type": "color",
+      "$value": "#052E16"
+    },
+    "amber800": {
+      "$type": "color",
+      "$value": "#92400E"
+    },
+    "amber50": {
+      "$type": "color",
+      "$value": "#FFFBEB"
+    },
+    "amber300": {
+      "$type": "color",
+      "$value": "#FCD34D"
+    },
+    "amber950": {
+      "$type": "color",
+      "$value": "#451A03"
+    },
+    "blue700": {
+      "$type": "color",
+      "$value": "#1D4ED8"
+    },
+    "blue50": {
+      "$type": "color",
+      "$value": "#EFF6FF"
+    },
+    "blue300": {
+      "$type": "color",
+      "$value": "#93C5FD"
+    },
+    "blue950": {
+      "$type": "color",
+      "$value": "#172554"
+    },
+    "red200": {
+      "$type": "color",
+      "$value": "#FECACA"
+    },
+    "violet600": {
+      "$type": "color",
+      "$value": "#7C3AED"
+    },
+    "violet300": {
+      "$type": "color",
+      "$value": "#C4B5FD"
+    },
+    "cyan700": {
+      "$type": "color",
+      "$value": "#0E7490"
+    },
+    "cyan300": {
+      "$type": "color",
+      "$value": "#67E8F9"
+    },
+    "teal900": {
+      "$type": "color",
+      "$value": "#134E4A"
+    },
+    "teal500": {
+      "$type": "color",
+      "$value": "#14B8A6"
+    },
+    "teal50": {
+      "$type": "color",
+      "$value": "#F0FDFA"
+    }
+  },
+  "spacing": {
+    "s0": {
+      "$type": "dimension",
+      "$value": 0
+    },
+    "s1": {
+      "$type": "dimension",
+      "$value": 4
+    },
+    "s2": {
+      "$type": "dimension",
+      "$value": 8
+    },
+    "s3": {
+      "$type": "dimension",
+      "$value": 12
+    },
+    "s4": {
+      "$type": "dimension",
+      "$value": 16
+    },
+    "s5": {
+      "$type": "dimension",
+      "$value": 20
+    },
+    "s6": {
+      "$type": "dimension",
+      "$value": 24
+    },
+    "s7": {
+      "$type": "dimension",
+      "$value": 28
+    },
+    "s8": {
+      "$type": "dimension",
+      "$value": 32
+    },
+    "s10": {
+      "$type": "dimension",
+      "$value": 40
+    },
+    "s12": {
+      "$type": "dimension",
+      "$value": 48
+    },
+    "s16": {
+      "$type": "dimension",
+      "$value": 64
+    }
+  },
+  "radius": {
+    "small": {
+      "$type": "dimension",
+      "$value": 4
+    },
+    "medium": {
+      "$type": "dimension",
+      "$value": 6
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": 8
+    },
+    "card": {
+      "$type": "dimension",
+      "$value": 12
+    },
+    "dialog": {
+      "$type": "dimension",
+      "$value": 16
+    }
+  },
+  "type": {
+    "bodySize": {
+      "$type": "dimension",
+      "$value": 14
+    },
+    "bodyLine": {
+      "$type": "number",
+      "$value": 1.4285714285714286
+    },
+    "readingSize": {
+      "$type": "dimension",
+      "$value": 16
+    },
+    "readingLine": {
+      "$type": "number",
+      "$value": 1.5
+    },
+    "titleSize": {
+      "$type": "dimension",
+      "$value": 24
+    },
+    "titleLine": {
+      "$type": "number",
+      "$value": 1.3333333333333333
+    },
+    "titleWeight": {
+      "$type": "fontWeight",
+      "$value": 600
+    },
+    "displaySize": {
+      "$type": "dimension",
+      "$value": 36
+    },
+    "displayLine": {
+      "$type": "number",
+      "$value": 1.2222222222222223
+    },
+    "displayWeight": {
+      "$type": "fontWeight",
+      "$value": 700
+    },
+    "pageSize": {
+      "$type": "dimension",
+      "$value": 24
+    },
+    "pageLine": {
+      "$type": "number",
+      "$value": 1.3333333333333333
+    },
+    "pageWeight": {
+      "$type": "fontWeight",
+      "$value": 600
+    },
+    "sectionSize": {
+      "$type": "dimension",
+      "$value": 20
+    },
+    "sectionLine": {
+      "$type": "number",
+      "$value": 1.4
+    },
+    "sectionWeight": {
+      "$type": "fontWeight",
+      "$value": 600
+    },
+    "cardSize": {
+      "$type": "dimension",
+      "$value": 16
+    },
+    "cardLine": {
+      "$type": "number",
+      "$value": 1.5
+    },
+    "cardWeight": {
+      "$type": "fontWeight",
+      "$value": 600
+    },
+    "bodyWeight": {
+      "$type": "fontWeight",
+      "$value": 400
+    },
+    "smallSize": {
+      "$type": "dimension",
+      "$value": 13
+    },
+    "smallLine": {
+      "$type": "number",
+      "$value": 1.3846153846153846
+    },
+    "smallWeight": {
+      "$type": "fontWeight",
+      "$value": 400
+    },
+    "captionSize": {
+      "$type": "dimension",
+      "$value": 12
+    },
+    "captionLine": {
+      "$type": "number",
+      "$value": 1.3333333333333333
+    },
+    "captionWeight": {
+      "$type": "fontWeight",
+      "$value": 400
+    },
+    "labelSize": {
+      "$type": "dimension",
+      "$value": 12
+    },
+    "labelLine": {
+      "$type": "number",
+      "$value": 1.3333333333333333
+    },
+    "labelWeight": {
+      "$type": "fontWeight",
+      "$value": 500
+    },
+    "buttonSize": {
+      "$type": "dimension",
+      "$value": 14
+    },
+    "buttonLine": {
+      "$type": "number",
+      "$value": 1.4285714285714286
+    },
+    "buttonWeight": {
+      "$type": "fontWeight",
+      "$value": 500
+    },
+    "financialSize": {
+      "$type": "dimension",
+      "$value": 30
+    },
+    "financialLine": {
+      "$type": "number",
+      "$value": 1.2666666666666666
+    },
+    "financialWeight": {
+      "$type": "fontWeight",
+      "$value": 600
+    },
+    "family": {
+      "$type": "string",
+      "$value": "Inter, system-ui, sans-serif"
+    }
+  },
+  "breakpoint": {
+    "medium": {
+      "$type": "dimension",
+      "$value": 600
+    },
+    "expanded": {
+      "$type": "dimension",
+      "$value": 840
+    },
+    "webSmall": {
+      "$type": "dimension",
+      "$value": 640
+    },
+    "webTablet": {
+      "$type": "dimension",
+      "$value": 768
+    },
+    "webDesktop": {
+      "$type": "dimension",
+      "$value": 1024
+    },
+    "webLarge": {
+      "$type": "dimension",
+      "$value": 1280
+    },
+    "webXl": {
+      "$type": "dimension",
+      "$value": 1536
+    }
+  },
+  "motion": {
+    "fast": {
+      "$type": "number",
+      "$value": 100
+    },
+    "normal": {
+      "$type": "number",
+      "$value": 200
+    },
+    "slow": {
+      "$type": "number",
+      "$value": 300
+    }
+  },
+  "theme": {
+    "light": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.slate50}"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{color.white}"
+      },
+      "surfaceMuted": {
+        "$type": "color",
+        "$value": "{color.slate100}"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "{color.slate900}"
+      },
+      "secondaryText": {
+        "$type": "color",
+        "$value": "{color.slate600}"
+      },
+      "mutedText": {
+        "$type": "color",
+        "$value": "{color.slate600}"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "{color.teal700}"
+      },
+      "onPrimary": {
+        "$type": "color",
+        "$value": "{color.white}"
+      },
+      "primaryHover": {
+        "$type": "color",
+        "$value": "{color.teal800}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.slate200}"
+      },
+      "inputBorder": {
+        "$type": "color",
+        "$value": "{color.slate500}"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.teal700}"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "{color.red700}"
+      },
+      "dangerSurface": {
+        "$type": "color",
+        "$value": "{color.red50}"
+      },
+      "onDanger": {
+        "$type": "color",
+        "$value": "{color.white}"
+      },
+      "successForeground": {
+        "$type": "color",
+        "$value": "{color.green800}"
+      },
+      "successBackground": {
+        "$type": "color",
+        "$value": "{color.green50}"
+      },
+      "successBorder": {
+        "$type": "color",
+        "$value": "{color.green300}"
+      },
+      "successHover": {
+        "$type": "color",
+        "$value": "{color.green50}"
+      },
+      "successStrongForeground": {
+        "$type": "color",
+        "$value": "{color.green800}"
+      },
+      "successMutedBackground": {
+        "$type": "color",
+        "$value": "{color.green50}"
+      },
+      "warningForeground": {
+        "$type": "color",
+        "$value": "{color.amber800}"
+      },
+      "warningBackground": {
+        "$type": "color",
+        "$value": "{color.amber50}"
+      },
+      "warningBorder": {
+        "$type": "color",
+        "$value": "{color.amber300}"
+      },
+      "warningHover": {
+        "$type": "color",
+        "$value": "{color.amber50}"
+      },
+      "warningStrongForeground": {
+        "$type": "color",
+        "$value": "{color.amber800}"
+      },
+      "warningMutedBackground": {
+        "$type": "color",
+        "$value": "{color.amber50}"
+      },
+      "informationForeground": {
+        "$type": "color",
+        "$value": "{color.blue700}"
+      },
+      "informationBackground": {
+        "$type": "color",
+        "$value": "{color.blue50}"
+      },
+      "informationBorder": {
+        "$type": "color",
+        "$value": "{color.blue300}"
+      },
+      "informationHover": {
+        "$type": "color",
+        "$value": "{color.blue50}"
+      },
+      "informationStrongForeground": {
+        "$type": "color",
+        "$value": "{color.blue700}"
+      },
+      "informationMutedBackground": {
+        "$type": "color",
+        "$value": "{color.blue50}"
+      },
+      "neutralForeground": {
+        "$type": "color",
+        "$value": "{color.slate600}"
+      },
+      "neutralBackground": {
+        "$type": "color",
+        "$value": "{color.slate100}"
+      },
+      "neutralBorder": {
+        "$type": "color",
+        "$value": "{color.slate300}"
+      },
+      "neutralHover": {
+        "$type": "color",
+        "$value": "{color.slate100}"
+      },
+      "neutralStrongForeground": {
+        "$type": "color",
+        "$value": "{color.slate600}"
+      },
+      "neutralMutedBackground": {
+        "$type": "color",
+        "$value": "{color.slate100}"
+      },
+      "dangerForeground": {
+        "$type": "color",
+        "$value": "{color.red700}"
+      },
+      "dangerBackground": {
+        "$type": "color",
+        "$value": "{color.red50}"
+      },
+      "dangerBorder": {
+        "$type": "color",
+        "$value": "{color.red200}"
+      },
+      "dangerHover": {
+        "$type": "color",
+        "$value": "{color.red50}"
+      },
+      "dangerStrongForeground": {
+        "$type": "color",
+        "$value": "{color.red700}"
+      },
+      "dangerMutedBackground": {
+        "$type": "color",
+        "$value": "{color.red50}"
+      },
+      "chart1": {
+        "$type": "color",
+        "$value": "{color.teal700}"
+      },
+      "chart2": {
+        "$type": "color",
+        "$value": "{color.blue700}"
+      },
+      "chart3": {
+        "$type": "color",
+        "$value": "{color.amber800}"
+      },
+      "chart4": {
+        "$type": "color",
+        "$value": "{color.violet600}"
+      },
+      "chart5": {
+        "$type": "color",
+        "$value": "{color.cyan700}"
+      },
+      "chart6": {
+        "$type": "color",
+        "$value": "{color.slate500}"
+      },
+      "accentBackground": {
+        "$type": "color",
+        "$value": "{color.teal50}"
+      },
+      "accentForeground": {
+        "$type": "color",
+        "$value": "{color.teal700}"
+      },
+      "disabledBackground": {
+        "$type": "color",
+        "$value": "{color.slate100}"
+      },
+      "disabledForeground": {
+        "$type": "color",
+        "$value": "{color.slate500}"
+      }
+    },
+    "dark": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.canvasDark}"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{color.surfaceDark}"
+      },
+      "surfaceMuted": {
+        "$type": "color",
+        "$value": "{color.slate800}"
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "{color.slate50}"
+      },
+      "secondaryText": {
+        "$type": "color",
+        "$value": "{color.slate300}"
+      },
+      "mutedText": {
+        "$type": "color",
+        "$value": "{color.slate400}"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "{color.teal400}"
+      },
+      "onPrimary": {
+        "$type": "color",
+        "$value": "{color.teal950}"
+      },
+      "primaryHover": {
+        "$type": "color",
+        "$value": "{color.teal100}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.slate700}"
+      },
+      "inputBorder": {
+        "$type": "color",
+        "$value": "{color.slate400}"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.teal400}"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "{color.red300}"
+      },
+      "dangerSurface": {
+        "$type": "color",
+        "$value": "{color.red950}"
+      },
+      "onDanger": {
+        "$type": "color",
+        "$value": "{color.red950}"
+      },
+      "successForeground": {
+        "$type": "color",
+        "$value": "{color.green300}"
+      },
+      "successBackground": {
+        "$type": "color",
+        "$value": "{color.green950}"
+      },
+      "successBorder": {
+        "$type": "color",
+        "$value": "{color.green800}"
+      },
+      "successHover": {
+        "$type": "color",
+        "$value": "{color.green950}"
+      },
+      "successStrongForeground": {
+        "$type": "color",
+        "$value": "{color.green300}"
+      },
+      "successMutedBackground": {
+        "$type": "color",
+        "$value": "{color.green950}"
+      },
+      "warningForeground": {
+        "$type": "color",
+        "$value": "{color.amber300}"
+      },
+      "warningBackground": {
+        "$type": "color",
+        "$value": "{color.amber950}"
+      },
+      "warningBorder": {
+        "$type": "color",
+        "$value": "{color.amber800}"
+      },
+      "warningHover": {
+        "$type": "color",
+        "$value": "{color.amber950}"
+      },
+      "warningStrongForeground": {
+        "$type": "color",
+        "$value": "{color.amber300}"
+      },
+      "warningMutedBackground": {
+        "$type": "color",
+        "$value": "{color.amber950}"
+      },
+      "informationForeground": {
+        "$type": "color",
+        "$value": "{color.blue300}"
+      },
+      "informationBackground": {
+        "$type": "color",
+        "$value": "{color.blue950}"
+      },
+      "informationBorder": {
+        "$type": "color",
+        "$value": "{color.blue700}"
+      },
+      "informationHover": {
+        "$type": "color",
+        "$value": "{color.blue950}"
+      },
+      "informationStrongForeground": {
+        "$type": "color",
+        "$value": "{color.blue300}"
+      },
+      "informationMutedBackground": {
+        "$type": "color",
+        "$value": "{color.blue950}"
+      },
+      "neutralForeground": {
+        "$type": "color",
+        "$value": "{color.slate300}"
+      },
+      "neutralBackground": {
+        "$type": "color",
+        "$value": "{color.slate800}"
+      },
+      "neutralBorder": {
+        "$type": "color",
+        "$value": "{color.slate600}"
+      },
+      "neutralHover": {
+        "$type": "color",
+        "$value": "{color.slate800}"
+      },
+      "neutralStrongForeground": {
+        "$type": "color",
+        "$value": "{color.slate300}"
+      },
+      "neutralMutedBackground": {
+        "$type": "color",
+        "$value": "{color.slate800}"
+      },
+      "dangerForeground": {
+        "$type": "color",
+        "$value": "{color.red300}"
+      },
+      "dangerBackground": {
+        "$type": "color",
+        "$value": "{color.red950}"
+      },
+      "dangerBorder": {
+        "$type": "color",
+        "$value": "{color.red700}"
+      },
+      "dangerHover": {
+        "$type": "color",
+        "$value": "{color.red950}"
+      },
+      "dangerStrongForeground": {
+        "$type": "color",
+        "$value": "{color.red300}"
+      },
+      "dangerMutedBackground": {
+        "$type": "color",
+        "$value": "{color.red950}"
+      },
+      "chart1": {
+        "$type": "color",
+        "$value": "{color.teal400}"
+      },
+      "chart2": {
+        "$type": "color",
+        "$value": "{color.blue300}"
+      },
+      "chart3": {
+        "$type": "color",
+        "$value": "{color.amber300}"
+      },
+      "chart4": {
+        "$type": "color",
+        "$value": "{color.violet300}"
+      },
+      "chart5": {
+        "$type": "color",
+        "$value": "{color.cyan300}"
+      },
+      "chart6": {
+        "$type": "color",
+        "$value": "{color.slate400}"
+      },
+      "accentBackground": {
+        "$type": "color",
+        "$value": "{color.teal950}"
+      },
+      "accentForeground": {
+        "$type": "color",
+        "$value": "{color.teal400}"
+      },
+      "disabledBackground": {
+        "$type": "color",
+        "$value": "{color.slate800}"
+      },
+      "disabledForeground": {
+        "$type": "color",
+        "$value": "{color.slate400}"
+      }
+    }
+  },
+  "icon": {
+    "xs": {
+      "$type": "dimension",
+      "$value": 12
+    },
+    "small": {
+      "$type": "dimension",
+      "$value": 16
+    },
+    "default": {
+      "$type": "dimension",
+      "$value": 20
+    },
+    "large": {
+      "$type": "dimension",
+      "$value": 24
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": 32
+    },
+    "display": {
+      "$type": "dimension",
+      "$value": 48
+    },
+    "stroke": {
+      "$type": "number",
+      "$value": 1.75
+    }
+  },
+  "component": {
+    "sidebarExpanded": {
+      "$type": "dimension",
+      "$value": 256
+    },
+    "sidebarCollapsed": {
+      "$type": "dimension",
+      "$value": 72
+    },
+    "topbarHeight": {
+      "$type": "dimension",
+      "$value": 64
+    },
+    "inputLabelGap": {
+      "$type": "dimension",
+      "$value": 6
+    },
+    "buttonSmall": {
+      "$type": "dimension",
+      "$value": 32
+    },
+    "buttonMedium": {
+      "$type": "dimension",
+      "$value": 40
+    },
+    "buttonLarge": {
+      "$type": "dimension",
+      "$value": 48
+    },
+    "rowCompact": {
+      "$type": "dimension",
+      "$value": 36
+    },
+    "rowNormal": {
+      "$type": "dimension",
+      "$value": 44
+    },
+    "rowComfortable": {
+      "$type": "dimension",
+      "$value": 56
+    },
+    "chartHeight": {
+      "$type": "dimension",
+      "$value": 240
+    }
+  },
+  "elevation": {
+    "none": {
+      "$type": "string",
+      "$value": "none"
+    },
+    "card": {
+      "$type": "string",
+      "$value": "0 1px 2px rgb(15 23 42 / 0.04)"
+    },
+    "popover": {
+      "$type": "string",
+      "$value": "0 6px 20px rgb(15 23 42 / 0.10)"
+    },
+    "dialog": {
+      "$type": "string",
+      "$value": "0 16px 48px rgb(15 23 42 / 0.16)"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@lendflow/demo-data",
+  "version": "0.2.0",
+  "private": true,
+  "exports": { ".": "./src/index.ts", "./seed.json": "./seed.json" }
+}
